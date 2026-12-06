@@ -13,6 +13,22 @@
 
 		<div class="grid gap-8 lg:grid-cols-2">
 			<div class="rounded-3xl bg-stone-50 p-8 ring-1 ring-stone-100 md:p-10">
+				<div class="mb-6 grid grid-cols-2 gap-3">
+					<div class="aspect-[4/3] overflow-hidden rounded-2xl">
+						<img
+							src="/mokoro.jpg"
+							alt="Gliding through the Delta waterways by mokoro"
+							class="h-full w-full object-cover"
+						/>
+					</div>
+					<div class="aspect-[4/3] overflow-hidden rounded-2xl">
+						<img
+							src="/mokoro-canoes.jpg"
+							alt="Traditional mokoro canoes moored at the water's edge"
+							class="h-full w-full object-cover"
+						/>
+					</div>
+				</div>
 				<h3 class="mb-4 text-2xl font-semibold text-stone-900">Mokoro Trips</h3>
 				<p class="leading-relaxed text-stone-700">
 					After a light breakfast, grab a wide-brimmed hat and a packed lunch. We’ll arrange pickup directly

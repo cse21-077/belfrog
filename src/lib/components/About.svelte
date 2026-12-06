@@ -4,18 +4,24 @@
 
 <section id="about" class="bg-white px-6 py-20 md:py-28">
 	<div class="mx-auto max-w-7xl">
-		<SectionHeading label="About Us" title="A little piece of heaven in the Okavango" />
+		<SectionHeading label="About Us" title="A Little Piece of Heaven in the Okavango" />
 
 		<div class="grid items-center gap-12 lg:grid-cols-2">
 			<div class="space-y-6 text-stone-700 leading-relaxed">
 				<p>
-					We’re an agro-tourism resort in the Okavango, Botswana, situated <strong>2km from the Buffalo Fence</strong> and <strong>20km from Maun</strong>.
+					Nestled in the heart of Botswana's beautiful Okavango region, The Bell Frog Inn offers a unique blend of bush hospitality, sustainable agriculture, and the tranquillity of the African wilderness. Situated just <strong>20 kilometres from Maun</strong> and <strong>2 kilometres from the Buffalo Fence</strong>, our little piece of paradise is a place to escape the bustle of everyday life and reconnect with nature.
 				</p>
 				<p>
-					Botswana is one of Africa’s most culturally and environmentally rich countries. It’s landlocked, with light soils, an arid to semi-arid climate, summer temperatures averaging over 40°C, and an annual rainfall of around 416mm. This little piece of heaven is where we decided to start farming.
+					Botswana is one of Africa's most remarkable countries, renowned for its extraordinary wildlife, rich cultural heritage, and vast, unspoilt landscapes. With its semi-arid climate, sandy soils, scorching summer temperatures, and unpredictable rainfall, it might seem an unlikely place to establish a farm. Yet this is precisely where we chose to put down roots, embracing the challenges of the environment and the opportunities it presents.
 				</p>
 				<p>
-					In Maun and the Okavango Delta, tourism is vital to our livelihoods. Our Agro-Tourism classification allows us to use up to <strong>50% of our plot for tourism</strong>, featuring a main building with a kitchen, lounge, dining area, and bar; two luxury tents; four standard tents; and a pool bar.
+					Agriculture and tourism are at the heart of what we do. Our agro-tourism concept brings these two worlds together, combining a working farm with a relaxed and welcoming bush retreat.
+				</p>
+				<p>
+					Our facilities include a charming main lodge with a restaurant, lounge, dining area, and bar, complemented by <strong>two luxury tented rooms</strong>, <strong>four standard tented rooms</strong>, and a swimming pool with its own poolside bar.
+				</p>
+				<p>
+					Whether you're joining us for a meal, staying a few nights, or simply enjoying a refreshing drink beside the pool, The Bell Frog Inn offers an authentic taste of life on the edge of the magnificent Okavango Delta.
 				</p>
 			</div>
 

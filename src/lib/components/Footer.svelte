@@ -11,7 +11,9 @@
 		{ label: 'Rates', href: '/#rates' },
 		{ label: 'About', href: '/#about' },
 		{ label: 'Experiences', href: '/#experiences' },
-		{ label: 'Reviews', href: '/#reviews' }
+		{ label: 'Reviews', href: '/#reviews' },
+		{ label: 'Directions', href: '/#directions' },
+		{ label: 'FAQ', href: '/#faq' }
 	] as const;
 </script>
 

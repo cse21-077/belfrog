@@ -16,16 +16,19 @@ const p = (text: string, opts: { bold?: string } = {}) =>
 	});
 
 const ABOUT_COPY = [
-	'We’re an agro-tourism resort in the Okavango, Botswana, situated 2km from the Buffalo Fence and 20km from Maun.',
-	'Botswana is one of Africa’s most culturally and environmentally rich countries. It’s landlocked, with light soils, an arid to semi-arid climate, summer temperatures averaging over 40°C, and an annual rainfall of around 416mm. This little piece of heaven is where we decided to start farming.',
-	'In Maun and the Okavango Delta, tourism is vital to our livelihoods. Our Agro-Tourism classification allows us to use up to 50% of our plot for tourism, featuring a main building with a kitchen, lounge, dining area, and bar; two luxury tents; four standard tents; and a pool bar.'
+	'Nestled in the heart of Botswana\'s beautiful Okavango region, The Bell Frog Inn offers a unique blend of bush hospitality, sustainable agriculture, and the tranquillity of the African wilderness. Situated just 20 kilometres from Maun and 2 kilometres from the Buffalo Fence, our little piece of paradise is a place to escape the bustle of everyday life and reconnect with nature.',
+	'Botswana is one of Africa\'s most remarkable countries, renowned for its extraordinary wildlife, rich cultural heritage, and vast, unspoilt landscapes. With its semi-arid climate, sandy soils, scorching summer temperatures, and unpredictable rainfall, it might seem an unlikely place to establish a farm. Yet this is precisely where we chose to put down roots, embracing the challenges of the environment and the opportunities it presents.',
+	'Agriculture and tourism are at the heart of what we do. Our agro-tourism concept brings these two worlds together, combining a working farm with a relaxed and welcoming bush retreat.',
+	'Our facilities include a charming main lodge with a restaurant, lounge, dining area, and bar, complemented by two luxury tented rooms, four standard tented rooms, and a swimming pool with its own poolside bar.',
+	'Whether you\'re joining us for a meal, staying a few nights, or simply enjoying a refreshing drink beside the pool, The Bell Frog Inn offers an authentic taste of life on the edge of the magnificent Okavango Delta.'
 ];
 
 const MORE_INFO_COPY = [
 	'The Bell Frog Inn is nestled in the heart of the Okavango Delta, alongside the seasonal Boro River, which originates in the Southern Angolan mountains, courses through the Caprivi strip and winds through the Delta — flowing past our Bar & Restaurant when the annual flood arrives.',
 	'Maun has over 55,000 inhabitants but still feels like an old frontier town. It’s an exciting off-road 40-minute drive to us, or — when water levels allow — a pleasant 35-minute boat jaunt in one of our Swamp Cruisers. On the way you’ll pass cattle, goats and donkeys — and if you’re lucky, elephants, hippos, crocodiles and an abundance of birdlife. During flood season, The Bell Frog enjoys 300 metres of beautiful waterfront.',
 	'Cool off in our inviting overflow pool while enjoying our renowned artisanal pizza and legendary chicken jalapeño pocket — just ask our bartender.',
-	'Each tented room offers a serene bush experience with its own ablution facilities, electricity for charging your devices, and views over the seasonal river when in flood. Wake up to a complimentary breakfast, and let us prepare a packed lunch for your upstream boat excursion or game drive.'
+	'Our on-site restaurant and bar serves breakfast, lunch and dinner daily, with meals enjoyed overlooking the river. We happily cater to special dietary requirements with 24 hours’ notice.',
+	'Each of our tented rooms offers a peaceful retreat in the heart of the African bush, complete with electricity for charging your devices and beautiful views of the seasonal river when in flood. Wake up to the sounds of nature and enjoy a delicious breakfast, included in your stay, before deciding how to spend your day. Set off on an adventure, explore the surrounding wilderness, or simply unwind by the pool and soak up the tranquillity of the Okavango Delta.'
 ];
 
 const MOKORO_COPY =
@@ -33,6 +36,38 @@ const MOKORO_COPY =
 
 const HELI_COPY =
 	'We’ve partnered with Helicopter Horizons for an incredible scenic flight over the south-western Okavango Delta. Doors are removed for unrestricted views, headsets keep you in touch with expert pilots, and you’ll soar above palm islands and lagoons. Choose from direct flight transfers, 30 & 45-minute doors-off scenic flights, or the Elephant Havens and Xhoo Community experiences.';
+
+const DIRECTIONS_COPY = [
+	'Set your Google Maps navigation from your destination to Boro Prison Road.',
+	'Once you reach Boro Prison Road, turn left and continue driving along that track towards the Boro area.',
+	'Keep an eye out for our “Bell Frog Inn” directional signs along the way, which will lead you straight to our entrance.',
+	'Note: We recommend a 4x4 or high-clearance vehicle for the local sandy tracks.',
+	'Important: Please do not set Google Maps directly to Bell Frog Inn for driving directions. Google Maps currently has a glitch where it doesn’t recognize our direct access track from Maun, so searching for our Inn directly routes you on a massive 6-hour detour around the region. In reality, the drive from Maun City Centre to Bell Frog Inn takes only about 40 minutes.',
+	'If you get lost or need live assistance along the way, please give us a call or WhatsApp +267 75 116 886, and we’ll guide you straight in!'
+];
+
+const FAQ_COPY: [string, string][] = [
+	[
+		'Do you have a restaurant that serves dinner?',
+		'Yes, we have an on-site restaurant and bar that serves breakfast, lunch, and dinner daily. You are welcome to enjoy your meals overlooking the river, and we can also cater to special dietary requirements with a 24-hour advance notice.'
+	],
+	[
+		'Can a small car reach your facility? If not, are you willing to pick up those that want to book accommodation with you?',
+		'No, a small sedan cannot reach the property — a high-clearance 4x4 vehicle is required. Transfer options from Maun: 4x4 Road Transfer (3+ nights) complimentary; 4x4 Road Transfer (1–2 nights) P500 round trip; Scenic Boat Transfer P1,200 one-way / P2,400 return; Helicopter Transfer $115 USD one-way / $230 USD return (min 2 PAX).'
+	],
+	[
+		'Do you have a double bed instead of two single beds?',
+		'Yes, our Luxury Tents are furnished with comfortable double beds. Our Standard Tents are configured with two single (twin) beds.'
+	],
+	[
+		'Are there private bathrooms in the rooms or a separate shared shower/toilet facility?',
+		'Luxury Tents feature private en-suite bathrooms located directly inside the tent. Standard Tents feature dedicated shared bathrooms/showers, located just a few steps outside the tent.'
+	],
+	[
+		'Where are you located?',
+		'We are located along the scenic Boro River on the edge of the Okavango Delta, just outside Maun, Botswana.'
+	]
+];
 
 export const GET: RequestHandler = async () => {
 	const [settings, tents, rates, reviewsCount] = await Promise.all([
@@ -63,7 +98,7 @@ export const GET: RequestHandler = async () => {
 
 		h('Stay — Rates & Booking'),
 		p('Complimentary Wi-Fi access at the bar on request.'),
-		p('A 50% non-refundable deposit secures your reservation.'),
+		p('A 50% non-refundable deposit required for direct bookings only.'),
 		p('Bank card facility available — no cash transactions required.'),
 	];
 
@@ -107,6 +142,10 @@ export const GET: RequestHandler = async () => {
 		h('Experiences'),
 		p(MOKORO_COPY, { bold: 'Mokoro Trips. ' }),
 		p(HELI_COPY, { bold: 'Doors-Off Helicopter Flights (Helicopter Horizons). ' }),
+		h('Directions — How to Get to The Bell Frog'),
+		...DIRECTIONS_COPY.map((text) => p(text)),
+		h('Frequently Asked Questions'),
+		...FAQ_COPY.flatMap(([q, a]) => [p('', { bold: q }), p(a)]),
 		h('Footer / Contact'),
 		p(settings.contactEmail, { bold: 'Email: ' }),
 		p(`WhatsApp: (+267) ${settings.whatsapp.slice(3, 7)} ${settings.whatsapp.slice(7)}`),

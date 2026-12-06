@@ -45,7 +45,7 @@
 					</li>
 					<li class="flex items-start gap-3">
 						<span class="mt-1 h-2 w-2 rounded-full bg-accent"></span>
-						<span>A 50% non-refundable deposit secures your reservation.</span>
+						<span>A 50% non-refundable deposit required for direct bookings only.</span>
 					</li>
 					<li class="flex items-start gap-3">
 						<span class="mt-1 h-2 w-2 rounded-full bg-accent"></span>
@@ -88,12 +88,21 @@
 						</p>
 					</div>
 				{/each}
-				<div class="col-span-2 overflow-hidden rounded-3xl">
-					<img
-						src={standardTent?.image ?? '/jackalberry.jpg'}
-						alt="Tented accommodation at The Bell Frog Inn"
-						class="h-64 w-full object-cover"
-					/>
+				<div class="col-span-2 grid grid-cols-2 gap-4">
+					<div class="overflow-hidden rounded-3xl">
+						<img
+							src={standardTent?.image ?? '/jackalberry.jpg'}
+							alt="Standard tented accommodation at The Bell Frog Inn"
+							class="h-64 w-full object-cover"
+						/>
+					</div>
+					<div class="overflow-hidden rounded-3xl">
+						<img
+							src="/luxury-tent-1.jpg"
+							alt="Luxury tented suite at The Bell Frog Inn"
+							class="h-64 w-full object-cover"
+						/>
+					</div>
 				</div>
 			</div>
 		</div>

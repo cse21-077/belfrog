@@ -7,6 +7,8 @@
 	import Experiences from '$lib/components/Experiences.svelte';
 	import Reviews from '$lib/components/Reviews.svelte';
 	import MoreInfo from '$lib/components/MoreInfo.svelte';
+	import Directions from '$lib/components/Directions.svelte';
+	import Faq from '$lib/components/Faq.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 
 	let { data } = $props();
@@ -29,5 +31,7 @@
 	<Experiences settings={data.settings} />
 	<Reviews reviews={data.reviews} settings={data.settings} />
 	<MoreInfo />
+	<Directions settings={data.settings} />
+	<Faq />
 	<Footer settings={data.settings} />
 </main>

@@ -27,6 +27,13 @@
 							class="h-full w-full object-cover"
 						/>
 					</div>
+					<div class="col-span-2 aspect-[16/9] overflow-hidden rounded-3xl">
+						<img
+							src="/about-serve.jpg"
+							alt="Pizza and drinks served at the restaurant and bar"
+							class="h-full w-full object-cover"
+						/>
+					</div>
 				</div>
 			</div>
 
@@ -41,7 +48,10 @@
 					Cool off in our inviting overflow pool while enjoying our renowned <strong>artisanal pizza</strong> and legendary <strong>chicken jalapeño pocket</strong> — just ask our bartender.
 				</p>
 				<p>
-					Each tented room offers a serene bush experience with its own ablution facilities, electricity for charging your devices, and views over the seasonal river when in flood. Wake up to a complimentary breakfast, and let us prepare a packed lunch for your upstream boat excursion or game drive.
+					Our on-site <strong>restaurant and bar</strong> serves breakfast, lunch and dinner daily, with meals enjoyed overlooking the river. We happily cater to special dietary requirements with 24 hours’ notice.
+				</p>
+				<p>
+					Each of our tented rooms offers a peaceful retreat in the heart of the African bush, complete with electricity for charging your devices and beautiful views of the seasonal river when in flood. Wake up to the sounds of nature and enjoy a delicious breakfast, included in your stay, before deciding how to spend your day. Set off on an adventure, explore the surrounding wilderness, or simply unwind by the pool and soak up the tranquillity of the Okavango Delta.
 				</p>
 			</div>
 		</div>
