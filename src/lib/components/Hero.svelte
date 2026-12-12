@@ -22,6 +22,8 @@
 		{ label: 'Rates', href: '/#rates' },
 		{ label: 'About', href: '/#about' },
 		{ label: 'Experiences', href: '/#experiences' },
+		{ label: 'Restaurant', href: '/restaurant' },
+		{ label: 'Xaxaba Village', href: '/boro-xaxaba-village-experience' },
 		{ label: 'Contact', href: '/#contact' }
 	] as const;
 

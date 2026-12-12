@@ -19,7 +19,7 @@ const ABOUT_COPY = [
 	'Nestled in the heart of Botswana\'s beautiful Okavango region, The Bell Frog Inn offers a unique blend of bush hospitality, sustainable agriculture, and the tranquillity of the African wilderness. Situated just 20 kilometres from Maun and 2 kilometres from the Buffalo Fence, our little piece of paradise is a place to escape the bustle of everyday life and reconnect with nature.',
 	'Botswana is one of Africa\'s most remarkable countries, renowned for its extraordinary wildlife, rich cultural heritage, and vast, unspoilt landscapes. With its semi-arid climate, sandy soils, scorching summer temperatures, and unpredictable rainfall, it might seem an unlikely place to establish a farm. Yet this is precisely where we chose to put down roots, embracing the challenges of the environment and the opportunities it presents.',
 	'Agriculture and tourism are at the heart of what we do. Our agro-tourism concept brings these two worlds together, combining a working farm with a relaxed and welcoming bush retreat.',
-	'Our facilities include a charming main lodge with a restaurant, lounge, dining area, and bar, complemented by two luxury tented rooms, four standard tented rooms, and a swimming pool with its own poolside bar.',
+	'Our facilities include the main Inn with a restaurant, lounge, dining area, and bar, complemented by two luxury tented rooms, four standard tented rooms, and a swimming pool with its own poolside bar.',
 	'Whether you\'re joining us for a meal, staying a few nights, or simply enjoying a refreshing drink beside the pool, The Bell Frog Inn offers an authentic taste of life on the edge of the magnificent Okavango Delta.'
 ];
 
@@ -36,6 +36,28 @@ const MOKORO_COPY =
 
 const HELI_COPY =
 	'We’ve partnered with Helicopter Horizons for an incredible scenic flight over the south-western Okavango Delta. Doors are removed for unrestricted views, headsets keep you in touch with expert pilots, and you’ll soar above palm islands and lagoons. Choose from direct flight transfers, 30 & 45-minute doors-off scenic flights, or the Elephant Havens and Xhoo Community experiences.';
+
+const RESTAURANT_COPY = [
+	'Good food, cold drinks, and Okavango river views.',
+	'At The Bell Frog Inn, we keep things simple, fresh, and unhurried. Born out of years of riverside vegetable farming along the Boro River, our kitchen brings homegrown ingredients straight to your table. No rush, no fuss, just great flavours in the heart of the Delta.',
+	'Artisanal wood-fired pizzas: Crispy, stone-oven baked to order and topped with fresh local produce; our signature crowd-pleaser after a morning on the water.',
+	'Hearty casual bites: From our local-favourite chicken and jalapeño pockets to relaxed pub-style plates, ideal for long, lazy afternoons.',
+	'Breakfast and bush packs: Fuel up before your safari with a riverside breakfast, or grab a freshly packed lunch to take along on your boat or mokoro excursion.',
+	'Ice-cold drinks: Pull up a seat at the bar or sink into a hammock with a cold beer, cocktail, or refreshment overlooking the river.'
+];
+
+const XAXABA_COPY = [
+	'Discover the heart of the Okavango Delta. Full-day adventure. Departure approximately 06:30 from The Bell Frog Inn; return approximately 17:30.',
+	'Join us for an unforgettable journey into the heart of the Okavango Delta, where spectacular wilderness, abundant wildlife and the warmth of a traditional village community await.',
+	'Our adventure begins at The Bell Frog Inn at approximately 06:30, heading deep into the Delta’s beautiful landscapes. After about an hour’s drive, we stop beneath a magnificent, ancient baobab tree to enjoy a refreshing cup of coffee or tea before continuing towards Xaxaba Village.',
+	'Although not officially a game drive, the journey offers exceptional opportunities to encounter Botswana’s remarkable wildlife. You may well see as much, if not more, than on a traditional safari through Moremi’s South Gate or the Khwai region. The journey itself is very much part of the adventure.',
+	'After approximately four hours of travelling through the wilderness, we arrive at Xaxaba, where the friendly local community welcomes us with traditional songs and dances, offering a wonderful glimpse into life and culture in the heart of the Delta.',
+	'You’ll also have the opportunity to admire and purchase beautiful handwoven baskets and other locally made crafts. There is absolutely no obligation to buy anything, although your support is greatly appreciated and contributes directly to the livelihoods of the local community.',
+	'Following a leisurely lunch and some time to relax and soak up the atmosphere, we set off on another exciting journey through the wilderness, returning to The Bell Frog Inn at approximately 17:30.',
+	'For those who would like to extend their adventure, we can arrange overnight camping or multi-night stays, with additional activities tailored to your interests. These may include afternoon game drives, guided walking safaris and other unforgettable bush experiences.',
+	'Whether you join us for a single day or stay a little longer, this is an opportunity to experience the Okavango Delta beyond the usual tourist routes, its wildlife, its landscapes and, most importantly, its people. The best of the Delta is right in our back garden.',
+	'Rates are not yet published. Contact us for current availability and pricing.'
+];
 
 const DIRECTIONS_COPY = [
 	'Set your Google Maps navigation from your destination to Boro Prison Road.',
@@ -142,6 +164,10 @@ export const GET: RequestHandler = async () => {
 		h('Experiences'),
 		p(MOKORO_COPY, { bold: 'Mokoro Trips. ' }),
 		p(HELI_COPY, { bold: 'Doors-Off Helicopter Flights (Helicopter Horizons). ' }),
+		h('Boro–Xaxaba Village Experience'),
+		...XAXABA_COPY.map((text) => p(text)),
+		h('Restaurant'),
+		...RESTAURANT_COPY.map((text) => p(text)),
 		h('Directions — How to Get to The Bell Frog'),
 		...DIRECTIONS_COPY.map((text) => p(text)),
 		h('Frequently Asked Questions'),

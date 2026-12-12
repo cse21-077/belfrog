@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import SectionHeading from './SectionHeading.svelte';
 </script>
 
@@ -39,16 +40,19 @@
 
 			<div class="order-1 space-y-6 leading-relaxed text-stone-700 lg:order-2">
 				<p>
+					Good food, cold drinks, and Okavango River views. At The Bell Frog Inn restaurant, years of
+					riverside vegetable farming along the Boro River bring homegrown ingredients straight to your
+					table. Enjoy wood-fired pizzas, casual bites, breakfast, bush packs, and refreshments at an
+					unhurried pace.
+					<a href={resolve('/restaurant')} class="font-semibold text-brand underline underline-offset-4 hover:text-brand-700">
+						Discover our restaurant
+					</a>
+				</p>
+				<p>
 					The Bell Frog Inn is nestled in the heart of the Okavango Delta, alongside the <strong>seasonal Boro River</strong>, which originates in the Southern Angolan mountains, courses through the Caprivi strip and winds through the Delta — flowing past our Bar &amp; Restaurant when the annual flood arrives.
 				</p>
 				<p>
 					Maun has over 55,000 inhabitants but still feels like an old frontier town. It’s an exciting off-road 40-minute drive to us, or — when water levels allow — a pleasant 35-minute boat jaunt in one of our Swamp Cruisers. On the way you’ll pass cattle, goats and donkeys — and if you’re lucky, elephants, hippos, crocodiles and an abundance of birdlife. During flood season, The Bell Frog enjoys 300 metres of beautiful waterfront.
-				</p>
-				<p>
-					Cool off in our inviting overflow pool while enjoying our renowned <strong>artisanal pizza</strong> and legendary <strong>chicken jalapeño pocket</strong> — just ask our bartender.
-				</p>
-				<p>
-					Our on-site <strong>restaurant and bar</strong> serves breakfast, lunch and dinner daily, with meals enjoyed overlooking the river. We happily cater to special dietary requirements with 24 hours’ notice.
 				</p>
 				<p>
 					Each of our tented rooms offers a peaceful retreat in the heart of the African bush, complete with electricity for charging your devices and beautiful views of the seasonal river when in flood. Wake up to the sounds of nature and enjoy a delicious breakfast, included in your stay, before deciding how to spend your day. Set off on an adventure, explore the surrounding wilderness, or simply unwind by the pool and soak up the tranquillity of the Okavango Delta.

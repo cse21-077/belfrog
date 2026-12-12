@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import SectionHeading from './SectionHeading.svelte';
 	import horizonLogo from '$lib/assets/Home - Helicopter Horizons/logo_horizon.png';
 	import riverside from '$lib/assets/riverside_beldftog.jpg';
@@ -77,6 +78,31 @@
 			</div>
 		</div>
 
+		<article class="mt-8 grid overflow-hidden rounded-3xl bg-stone-50 ring-1 ring-stone-100 md:grid-cols-2">
+			<div class="min-h-64 overflow-hidden">
+				<img
+					src="/fig-tree.jpg"
+					alt="A mature tree in the Okavango Delta landscape"
+					class="h-full w-full object-cover"
+				/>
+			</div>
+			<div class="p-8 md:p-10">
+				<p class="text-sm font-semibold uppercase tracking-widest text-accent">Full-day adventure · 06:30–17:30</p>
+				<h3 class="mt-3 text-2xl font-semibold text-stone-900">Boro–Xaxaba Village Experience</h3>
+				<p class="mt-4 leading-relaxed text-stone-700">
+					Travel through Delta wilderness to Xaxaba Village for a warm community welcome, traditional
+					songs and dances, handwoven crafts and a leisurely lunch. The wildlife-rich journey is part of
+					the adventure.
+				</p>
+				<a
+					href={resolve('/boro-xaxaba-village-experience')}
+					class="mt-6 inline-flex items-center rounded-full bg-brand px-6 py-3 font-semibold text-white transition hover:bg-brand-700"
+				>
+					Explore the Xaxaba experience
+				</a>
+			</div>
+		</article>
+
 		<div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
 			<div class="aspect-[4/3] overflow-hidden rounded-3xl sm:col-span-2">
 				<img
@@ -89,7 +115,7 @@
 				<div class="aspect-[4/3] overflow-hidden rounded-3xl">
 					<img
 						src="/heli-landing.jpg"
-						alt="Helicopter landing at the lodge"
+						alt="Helicopter landing at The Bell Frog Inn"
 						class="h-full w-full object-cover"
 					/>
 				</div>

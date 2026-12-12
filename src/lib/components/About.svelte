@@ -18,7 +18,7 @@
 					Agriculture and tourism are at the heart of what we do. Our agro-tourism concept brings these two worlds together, combining a working farm with a relaxed and welcoming bush retreat.
 				</p>
 				<p>
-					Our facilities include a charming main lodge with a restaurant, lounge, dining area, and bar, complemented by <strong>two luxury tented rooms</strong>, <strong>four standard tented rooms</strong>, and a swimming pool with its own poolside bar.
+					Our facilities include the main Inn with a restaurant, lounge, dining area, and bar, complemented by <strong>two luxury tented rooms</strong>, <strong>four standard tented rooms</strong>, and a swimming pool with its own poolside bar.
 				</p>
 				<p>
 					Whether you're joining us for a meal, staying a few nights, or simply enjoying a refreshing drink beside the pool, The Bell Frog Inn offers an authentic taste of life on the edge of the magnificent Okavango Delta.
@@ -44,11 +44,11 @@
 					/>
 				</div>
 
-				<!-- Middle-right: guests at the lodge table -->
+				<!-- Middle-right: guests at the Inn table -->
 				<div class="overflow-hidden rounded-3xl bg-stone-100">
 					<img
 						src="/about-table.jpg"
-						alt="Guests relaxing together at the lodge"
+						alt="Guests relaxing together at The Bell Frog Inn"
 						class="h-full w-full object-cover aspect-[4/3] rounded-3xl"
 					/>
 				</div>
