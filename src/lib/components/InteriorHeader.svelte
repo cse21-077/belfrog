@@ -7,7 +7,7 @@
 		{ label: 'Stay', href: '/#accommodation' },
 		{ label: 'Experiences', href: '/#experiences' },
 		{ label: 'Restaurant', href: '/restaurant' },
-		{ label: 'Xaxaba Village', href: '/boro-xaxaba-village-experience' }
+		{ label: 'Contact', href: '/#contact' }
 	] as const;
 </script>
 

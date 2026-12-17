@@ -18,12 +18,9 @@
 
 	const navLinks = [
 		{ label: 'Stay', href: '/#accommodation' },
-		{ label: 'Tented Accommodation', href: '/#glamping' },
-		{ label: 'Rates', href: '/#rates' },
-		{ label: 'About', href: '/#about' },
 		{ label: 'Experiences', href: '/#experiences' },
 		{ label: 'Restaurant', href: '/restaurant' },
-		{ label: 'Xaxaba Village', href: '/boro-xaxaba-village-experience' },
+		{ label: 'About', href: '/#about' },
 		{ label: 'Contact', href: '/#contact' }
 	] as const;
 

@@ -6,14 +6,10 @@
 	let { settings }: { settings: SiteSettings } = $props();
 
 	const quickLinks = [
-		{ label: 'Accommodation', href: '/#accommodation' },
-		{ label: 'Tented Accommodation', href: '/#glamping' },
-		{ label: 'Rates', href: '/#rates' },
-		{ label: 'About', href: '/#about' },
+		{ label: 'Stay', href: '/#accommodation' },
 		{ label: 'Experiences', href: '/#experiences' },
-		{ label: 'Boro–Xaxaba Village Experience', href: '/boro-xaxaba-village-experience' },
 		{ label: 'Restaurant', href: '/restaurant' },
-		{ label: 'Reviews', href: '/#reviews' },
+		{ label: 'About', href: '/#about' },
 		{ label: 'Directions', href: '/#directions' },
 		{ label: 'FAQ', href: '/#faq' }
 	] as const;
