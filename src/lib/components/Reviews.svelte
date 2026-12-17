@@ -33,7 +33,7 @@
 	const stars = (rating: number) => '★★★★★'.slice(0, rating) + '☆☆☆☆☆'.slice(0, 5 - rating);
 </script>
 
-<section id="reviews" class="bg-stone-50 px-6 py-20 md:py-28">
+<section id="reviews" class="bg-white px-6 py-20 md:py-28">
 	<div class="mx-auto max-w-4xl">
 		<SectionHeading label="Guest Book" title="What Our Guests Say" />
 

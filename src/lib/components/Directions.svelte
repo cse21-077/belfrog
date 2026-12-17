@@ -11,7 +11,17 @@
 	];
 </script>
 
-<section id="directions" class="bg-stone-50 px-6 py-20 md:py-28">
+<section id="directions" class="relative isolate overflow-hidden px-6 py-20 md:py-28">
+	<div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+		<iframe
+			title="Map of the Boro River area in the Okavango Delta"
+			src="https://maps.google.com/maps?q=Boro%20River%2C%20Okavango%20Delta%2C%20Botswana&z=10&output=embed"
+			class="absolute inset-0 h-full w-full border-0 opacity-30 grayscale"
+			loading="lazy"
+			tabindex="-1"
+		></iframe>
+		<div class="absolute inset-0 bg-white/75"></div>
+	</div>
 	<div class="mx-auto max-w-7xl">
 		<SectionHeading label="Directions" title="How to Get to The Bell Frog" />
 
@@ -29,7 +39,7 @@
 						</li>
 					{/each}
 				</ol>
-				<p class="mt-8 rounded-2xl bg-stone-50 px-5 py-4 text-sm leading-relaxed text-stone-600 ring-1 ring-stone-100">
+				<p class="mt-8 rounded-2xl bg-white px-5 py-4 text-sm leading-relaxed text-stone-600 ring-1 ring-stone-200">
 					<strong class="text-stone-900">Note:</strong> We recommend a 4x4 or high-clearance vehicle
 					for the local sandy tracks.
 				</p>

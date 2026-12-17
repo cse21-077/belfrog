@@ -27,7 +27,7 @@
 
 			<div class="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:grid-rows-2">
 				<!-- Large feature: pizza & drinks served at the bar (spans 2 cols, 2 rows on desktop) -->
-				<div class="col-span-1 sm:col-span-2 sm:row-span-2 overflow-hidden rounded-3xl bg-stone-100">
+				<div class="col-span-1 sm:col-span-2 sm:row-span-2 overflow-hidden rounded-3xl bg-white">
 					<img
 						src="/about-serve.jpg"
 						alt="Fresh pizza and drinks served at the Bell Frog bar"
@@ -36,7 +36,7 @@
 				</div>
 
 				<!-- Top-right: boat trip boarding -->
-				<div class="overflow-hidden rounded-3xl bg-stone-100">
+				<div class="overflow-hidden rounded-3xl bg-white">
 					<img
 						src="/about-boat.jpg"
 						alt="Guests boarding a boat at the dock"
@@ -45,7 +45,7 @@
 				</div>
 
 				<!-- Middle-right: guests at the Inn table -->
-				<div class="overflow-hidden rounded-3xl bg-stone-100">
+				<div class="overflow-hidden rounded-3xl bg-white">
 					<img
 						src="/about-table.jpg"
 						alt="Guests relaxing together at The Bell Frog Inn"

@@ -22,7 +22,7 @@
 	}
 </script>
 
-<section id="glamping" class="bg-stone-50 px-6 py-20 md:py-28">
+<section id="glamping" class="bg-white px-6 py-20 md:py-28">
 	<div class="mx-auto max-w-7xl">
 		<SectionHeading label="Tents" title="Tented Accommodation" />
 

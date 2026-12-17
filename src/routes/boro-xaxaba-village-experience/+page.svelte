@@ -83,7 +83,7 @@
 				</p>
 			</div>
 
-			<aside class="h-fit rounded-3xl bg-stone-50 p-7 ring-1 ring-stone-100">
+			<aside class="h-fit rounded-3xl bg-white p-7 ring-1 ring-stone-200">
 				<h2 class="text-2xl font-bold text-stone-900">Your day at a glance</h2>
 				<dl class="mt-6 space-y-5">
 					<div>
@@ -126,7 +126,7 @@
 		</div>
 	</section>
 
-	<section class="bg-stone-50 px-6 py-16 md:py-20">
+	<section class="bg-white px-6 py-16 md:py-20">
 		<div class="mx-auto grid max-w-7xl items-center gap-10 md:grid-cols-2">
 			<div>
 				<p class="text-sm font-semibold uppercase tracking-widest text-accent">Make it an overnight adventure</p>

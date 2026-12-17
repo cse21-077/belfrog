@@ -22,7 +22,7 @@
 		<SectionHeading label="Stay" title="Accommodation & Rates" />
 
 		<div class="grid gap-8 lg:grid-cols-2">
-			<div class="rounded-3xl bg-stone-50 p-8 md:p-10">
+			<div class="rounded-3xl bg-white p-8 ring-1 ring-stone-200 md:p-10">
 				<h3 class="mb-6 text-2xl font-semibold text-stone-900">Rates & Booking</h3>
 				<ul class="space-y-5 text-stone-700">
 					{#each glampingRates as rate (rate.id)}

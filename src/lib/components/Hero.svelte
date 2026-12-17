@@ -64,11 +64,11 @@
 	<div class="absolute inset-0 bg-gradient-to-b from-black/50 via-black/20 to-black/50"></div>
 
 	<header
-		class="fixed inset-x-0 top-0 z-50 transition-all duration-300 {scrolled
-			? 'bg-white/95 shadow-sm backdrop-blur'
-			: 'bg-transparent'}"
+		class="fixed z-50 transition-all duration-300 {scrolled
+			? 'left-1/2 top-3 w-max max-w-[calc(100%-1.5rem)] -translate-x-1/2 rounded-full border border-white/70 bg-white/95 shadow-lg shadow-stone-900/10 backdrop-blur'
+			: 'inset-x-0 top-0 bg-transparent'}"
 	>
-		<div class="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center px-6 py-4 lg:grid-cols-[1fr_auto_1fr]">
+		<div class="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center px-5 py-3 lg:grid-cols-[1fr_auto_1fr] lg:gap-6 lg:px-6">
 			<a href={resolve('/#top')} class="flex items-center justify-self-start">
 				<img
 					src={logo}

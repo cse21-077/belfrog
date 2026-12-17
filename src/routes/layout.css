@@ -20,6 +20,7 @@ html {
 
 html, body {
 	font-family: var(--font-sans);
+	background-color: #fff;
 }
 
 /* Headings use an expressive serif to set the mood; body uses a clean sans for readability */

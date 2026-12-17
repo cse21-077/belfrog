@@ -21,7 +21,7 @@
 
 <InteriorHeader />
 <main>
-	<section class="bg-stone-50 px-6 py-16 md:py-24">
+	<section class="bg-white px-6 py-16 md:py-24">
 		<div class="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
 			<div>
 				<p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">The Bell Frog Inn · Boro River</p>
@@ -58,28 +58,28 @@
 				<h2 class="mt-3 text-3xl font-bold text-stone-900 md:text-4xl">What’s on the menu</h2>
 			</div>
 			<div class="grid gap-5 md:grid-cols-2">
-				<article class="rounded-3xl bg-stone-50 p-7 ring-1 ring-stone-100">
+				<article class="rounded-3xl bg-white p-7 ring-1 ring-stone-200">
 					<h3 class="text-xl font-semibold text-stone-900">Artisanal wood-fired pizzas</h3>
 					<p class="mt-3 leading-relaxed text-stone-600">
 						Crispy, stone-oven baked to order and topped with fresh local produce; our signature
 						crowd-pleaser after a morning on the water.
 					</p>
 				</article>
-				<article class="rounded-3xl bg-stone-50 p-7 ring-1 ring-stone-100">
+				<article class="rounded-3xl bg-white p-7 ring-1 ring-stone-200">
 					<h3 class="text-xl font-semibold text-stone-900">Hearty casual bites</h3>
 					<p class="mt-3 leading-relaxed text-stone-600">
 						From our local-favourite chicken and jalapeño pockets to relaxed pub-style plates, ideal for
 						long, lazy afternoons.
 					</p>
 				</article>
-				<article class="rounded-3xl bg-stone-50 p-7 ring-1 ring-stone-100">
+				<article class="rounded-3xl bg-white p-7 ring-1 ring-stone-200">
 					<h3 class="text-xl font-semibold text-stone-900">Breakfast and bush packs</h3>
 					<p class="mt-3 leading-relaxed text-stone-600">
 						Fuel up before your safari with a riverside breakfast, or grab a freshly packed lunch to take
 						along on your boat or mokoro excursion.
 					</p>
 				</article>
-				<article class="rounded-3xl bg-stone-50 p-7 ring-1 ring-stone-100">
+				<article class="rounded-3xl bg-white p-7 ring-1 ring-stone-200">
 					<h3 class="text-xl font-semibold text-stone-900">Ice-cold drinks</h3>
 					<p class="mt-3 leading-relaxed text-stone-600">
 						Pull up a seat at the bar or sink into a hammock with a cold beer, cocktail, or refreshment

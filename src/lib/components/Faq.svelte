@@ -56,7 +56,7 @@
 		<div class="space-y-4">
 			{#each faqs as faq, i (faq.q)}
 				{@const isOpen = openIndex === i}
-				<div class="overflow-hidden rounded-3xl bg-stone-50 ring-1 ring-stone-100">
+				<div class="overflow-hidden rounded-3xl bg-white ring-1 ring-stone-200">
 					<button
 						type="button"
 						onclick={() => toggle(i)}

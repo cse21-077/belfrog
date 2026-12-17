@@ -22,7 +22,7 @@
 	/>
 </svelte:head>
 
-<main>
+<main class="bg-white">
 	<Hero settings={data.settings} />
 	<Stay tents={data.tents} rates={data.rates} settings={data.settings} />
 	<Glamping tents={data.tents} settings={data.settings} />
