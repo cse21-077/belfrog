@@ -3,6 +3,7 @@
 	import SectionHeading from './SectionHeading.svelte';
 	import horizonLogo from '$lib/assets/Home - Helicopter Horizons/logo_horizon.png';
 	import riverside from '$lib/assets/riverside_beldftog.jpg';
+	import xab3 from '$lib/assets/xab3.jpeg';
 	import type { SiteSettings } from '$lib/cms';
 
 	let { settings }: { settings: SiteSettings } = $props();
@@ -81,8 +82,8 @@
 		<article class="mt-8 grid overflow-hidden rounded-3xl bg-stone-50 ring-1 ring-stone-100 md:grid-cols-2">
 			<div class="min-h-64 overflow-hidden">
 				<img
-					src="/fig-tree.jpg"
-					alt="A mature tree in the Okavango Delta landscape"
+					src={xab3}
+					alt="Camp accommodation for the Xaxaba Village experience"
 					class="h-full w-full object-cover"
 				/>
 			</div>

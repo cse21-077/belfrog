@@ -1,6 +1,9 @@
 <script lang="ts">
 	import Footer from '$lib/components/Footer.svelte';
 	import InteriorHeader from '$lib/components/InteriorHeader.svelte';
+	import xab2 from '$lib/assets/xab2.jpeg';
+	import xabab1 from '$lib/assets/xabab1.jpeg';
+	import xab3 from '$lib/assets/xab3.jpeg';
 
 	let { data } = $props();
 </script>
@@ -25,8 +28,8 @@
 <main>
 	<section class="relative overflow-hidden bg-stone-900 px-6 py-20 text-white md:py-28">
 		<div class="absolute inset-0">
-			<img src="/hero-garden.jpg" alt="" class="h-full w-full object-cover opacity-35" />
-			<div class="absolute inset-0 bg-gradient-to-r from-stone-950/85 via-stone-950/60 to-stone-950/20"></div>
+			<img src={xabab1} alt="Camp on the Okavango Delta beside the river" class="h-full w-full object-cover" />
+			<div class="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/65 to-stone-950/15"></div>
 		</div>
 		<div class="relative mx-auto max-w-7xl">
 			<p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-white/75">A full-day Delta adventure</p>
@@ -104,6 +107,25 @@
 		</div>
 	</section>
 
+	<section class="px-6 pb-16 md:pb-24">
+		<div class="mx-auto grid max-w-7xl gap-5 md:grid-cols-2">
+			<figure class="overflow-hidden rounded-3xl">
+				<img
+					src={xab2}
+					alt="Journeying by boat towards the Xaxaba camp"
+					class="aspect-[4/3] h-full w-full object-cover"
+				/>
+			</figure>
+			<figure class="overflow-hidden rounded-3xl">
+				<img
+					src={xab3}
+					alt="Tent camp and accommodation at Xaxaba"
+					class="aspect-[4/3] h-full w-full object-cover"
+				/>
+			</figure>
+		</div>
+	</section>
+
 	<section class="bg-stone-50 px-6 py-16 md:py-20">
 		<div class="mx-auto grid max-w-7xl items-center gap-10 md:grid-cols-2">
 			<div>
@@ -122,8 +144,8 @@
 			</div>
 			<div class="overflow-hidden rounded-3xl">
 				<img
-					src="/about-boat.jpg"
-					alt="A boat ready for an adventure on the Okavango Delta"
+					src={xab2}
+					alt="A boat journey through the Okavango Delta"
 					class="aspect-[4/3] h-full w-full object-cover"
 				/>
 			</div>
