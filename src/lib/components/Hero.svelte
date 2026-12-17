@@ -68,8 +68,8 @@
 			? 'bg-white/95 shadow-sm backdrop-blur'
 			: 'bg-transparent'}"
 	>
-		<div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-			<a href={resolve('/#top')} class="flex items-center">
+		<div class="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center px-6 py-4 lg:grid-cols-[1fr_auto_1fr]">
+			<a href={resolve('/#top')} class="flex items-center justify-self-start">
 				<img
 					src={logo}
 					alt="The Bell Frog Inn"
@@ -77,10 +77,13 @@
 				/>
 			</a>
 
-			<nav class="hidden items-center gap-6 text-sm font-semibold lg:flex {scrolled ? 'text-stone-800' : 'text-white'}">
+			<nav class="hidden items-center justify-self-center gap-6 text-sm font-semibold lg:flex {scrolled ? 'text-stone-800' : 'text-white'}">
 				{#each navLinks as link (link.href)}
 					<a href={resolve(link.href)} class="transition-colors hover:text-brand">{link.label}</a>
 				{/each}
+			</nav>
+
+			<div class="hidden items-center justify-self-end gap-3 lg:flex">
 				<a
 					href={settings.airbnbUrl}
 					target="_blank"
@@ -99,11 +102,11 @@
 				>
 					Booking.com
 				</a>
-			</nav>
+			</div>
 
 			<button
 				type="button"
-				class="rounded-lg p-2 transition lg:hidden {scrolled ? 'text-stone-800 hover:bg-stone-100' : 'text-white hover:bg-white/10'}"
+				class="justify-self-end rounded-lg p-2 transition lg:hidden {scrolled ? 'text-stone-800 hover:bg-stone-100' : 'text-white hover:bg-white/10'}"
 				aria-label="Open menu"
 				aria-expanded={mobileMenuOpen}
 				onclick={toggleMenu}
