@@ -56,7 +56,7 @@ model Tent {
 	localName     String       @default("")
 	image         String
 	capacity      Int          @default(2)
-	pricePerNight Int?         @map("price_per_night")
+	pricePerNight Float?       @map("price_per_night")
 	blurb         String?
 	airbnbUrl     String       @default("") @map("airbnb_url")
 	sortOrder     Int          @default(0) @map("sort_order")
@@ -98,7 +98,7 @@ model RatePrice {
 	id        String   @id @default(uuid())
 	rate      Rate     @relation(fields: [rateId], references: [id], onDelete: Cascade)
 	rateId    String   @map("rate_id")
-	amount    Int?
+	amount    Float?
 	currency  Currency @default(BWP)
 	label     String   @default("")
 	sortOrder Int      @default(0) @map("sort_order")

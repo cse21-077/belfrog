@@ -25,6 +25,11 @@
 	function removeRow(i: number) {
 		priceRows = priceRows.filter((_, idx) => idx !== i);
 	}
+
+	function formatAmount(amount: number | null) {
+		if (amount === null) return '';
+		return Number.isInteger(amount) ? String(amount) : amount.toFixed(2);
+	}
 </script>
 
 <div class="mb-8 flex items-center justify-between">
@@ -103,7 +108,7 @@
 					<div class="flex flex-wrap items-end gap-3 rounded-2xl bg-stone-50 p-4 ring-1 ring-stone-100">
 						<div class="w-32">
 							<span class={labelCls}>Amount</span>
-							<input name="price.{i}.amount" type="number" min="0" step="1" class={inputCls} value={row.amount ?? ''} placeholder="2950" />
+							<input name="price.{i}.amount" type="number" min="0" step="0.01" class={inputCls} value={formatAmount(row.amount)} placeholder="3156.50" />
 						</div>
 						<div class="w-28">
 							<span class={labelCls}>Currency</span>

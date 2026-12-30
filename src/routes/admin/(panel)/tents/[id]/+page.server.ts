@@ -51,8 +51,13 @@ export const actions: Actions = {
 		if (!Number.isInteger(capacity) || capacity < 1 || capacity > 20) {
 			return fail(400, { message: 'Capacity must be between 1 and 20.' });
 		}
-		if (pricePerNight !== null && (!Number.isInteger(pricePerNight) || pricePerNight < 0)) {
-			return fail(400, { message: 'Price must be a whole number of Pula (or empty).' });
+		if (
+			pricePerNight !== null &&
+				(!Number.isFinite(pricePerNight) ||
+					pricePerNight < 0 ||
+					Math.abs(pricePerNight * 100 - Math.round(pricePerNight * 100)) > 1e-8)
+		) {
+			return fail(400, { message: 'Price must be a non-negative amount with at most two decimal places (or empty).' });
 		}
 		if (airbnbUrl && !/^https?:\/\//.test(airbnbUrl)) {
 			return fail(400, { message: 'Airbnb URL must start with http(s):// (or be left empty).' });

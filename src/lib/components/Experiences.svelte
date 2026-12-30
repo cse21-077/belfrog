@@ -47,7 +47,7 @@
 							href="#rates"
 							class="inline-flex items-center rounded-full border-2 border-brand px-6 py-3 font-semibold text-brand transition hover:bg-brand hover:text-white"
 						>
-							See 2026 rates
+							See 2027 rates
 						</a>
 					</div>
 				</div>
@@ -86,7 +86,7 @@
 						Okavango Delta. Doors are removed for unrestricted views, headsets keep you in touch with expert
 						pilots, and you’ll soar above palm islands and lagoons. Choose from direct flight transfers,
 						30 &amp; 45-minute doors-off scenic flights, or the Elephant Havens and Xhoo Community
-						experiences — all listed in our 2026 rates.
+						experiences — see our 2026 reference prices below; the 2027 partner tariff is pending.
 					</p>
 					<a
 						href="#rates"

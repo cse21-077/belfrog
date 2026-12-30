@@ -15,6 +15,12 @@ const p = (text: string, opts: { bold?: string } = {}) =>
 		]
 	});
 
+const formatRateAmount = (amount: number, currency: string) =>
+	amount.toLocaleString('en-US', {
+		minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+		maximumFractionDigits: 2
+	}) + ` ${currency}`;
+
 const ABOUT_COPY = [
 	'Nestled in the heart of Botswana\'s beautiful Okavango region, The Bell Frog Inn offers a unique blend of bush hospitality, sustainable agriculture, and the tranquillity of the African wilderness. Situated just 20 kilometres from Maun and 2 kilometres from the Buffalo Fence, our little piece of paradise is a place to escape the bustle of everyday life and reconnect with nature.',
 	'Botswana is one of Africa\'s most remarkable countries, renowned for its extraordinary wildlife, rich cultural heritage, and vast, unspoilt landscapes. With its semi-arid climate, sandy soils, scorching summer temperatures, and unpredictable rainfall, it might seem an unlikely place to establish a farm. Yet this is precisely where we chose to put down roots, embracing the challenges of the environment and the opportunities it presents.',
@@ -113,7 +119,7 @@ export const GET: RequestHandler = async () => {
 
 	const children: Paragraph[] = [
 		h('The Bell Frog Inn — Website Copy', HeadingLevel.TITLE),
-		p(`Exported from the CMS. Reviews managed in the CMS (${reviewsCount} published) are guest content and excluded.`, {}),
+		p(`Exported from the CMS. Bell Frog rates are valid 1 Jan–31 Dec 2027. Reviews managed in the CMS (${reviewsCount} published) are guest content and excluded.`, {}),
 
 		h('Hero'),
 		p(settings.heroSubtitle, { bold: `${settings.heroTitle} — ` }),
@@ -127,13 +133,13 @@ export const GET: RequestHandler = async () => {
 	for (const tent of tents) {
 		children.push(
 			p(
-				` — Sleeps ${tent.capacity} (maximum ${tent.capacity} guests)${tent.pricePerNight ? `, P${tent.pricePerNight} per night` : ''}${tent.blurb ? `. ${tent.blurb}` : ''}.`,
+				` — Sleeps ${tent.capacity} (maximum ${tent.capacity} guests)${tent.pricePerNight != null ? `, ${formatRateAmount(tent.pricePerNight, 'BWP')} per tent per night` : ''}${tent.blurb ? `. ${tent.blurb}` : ''}.`,
 				{ bold: `${tent.name} (${tent.localName})` }
 			)
 		);
 	}
 
-	children.push(h('Activities & Transfer Rates 2026'));
+	children.push(h('2027 Activities & Transfer Rates'));
 
 	for (const [category, title] of Object.entries(categoryOrder)) {
 		const items = rates.filter((r) => r.category === category);
@@ -146,7 +152,7 @@ export const GET: RequestHandler = async () => {
 					: rate.unit === 'ON_REQUEST'
 						? 'On request'
 						: rate.prices
-								.map((pr) => `${pr.amount != null ? `${pr.currency} ${pr.amount}` : ''} ${pr.label}`.trim())
+								.map((pr) => `${pr.amount != null ? formatRateAmount(pr.amount, pr.currency) : ''} ${pr.label}`.trim())
 								.join(' | ') || '—';
 			children.push(
 				p(` — ${priceText}${rate.minPax ? ` (min ${rate.minPax} pax)` : ''}. ${rate.details}`, {

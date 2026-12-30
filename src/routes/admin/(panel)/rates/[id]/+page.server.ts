@@ -75,8 +75,11 @@ export const actions: Actions = {
 			const row = rows.get(idx)!;
 			const amountRaw = (row.amount ?? '').trim();
 			const amount = amountRaw === '' ? null : Number(amountRaw);
-			if (amount !== null && (!Number.isFinite(amount) || amount < 0)) {
-				return fail(400, { message: `Price row ${idx + 1}: amount must be a positive number (or empty).` });
+			if (
+				amount !== null &&
+				(!Number.isFinite(amount) || amount < 0 || Math.abs(amount * 100 - Math.round(amount * 100)) > 1e-8)
+			) {
+				return fail(400, { message: `Price row ${idx + 1}: amount must be a non-negative amount with at most two decimal places (or empty).` });
 			}
 			const currency = CURRENCIES.includes(row.currency) ? row.currency : 'BWP';
 			prices.push({

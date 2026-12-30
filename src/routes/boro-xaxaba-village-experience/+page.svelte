@@ -44,7 +44,9 @@
 			>
 				Enquire about this experience
 			</a>
-			<p class="mt-3 text-sm text-white/75">Rates are not yet published. Contact us for current availability and pricing.</p>
+			<p class="mt-3 text-sm text-white/75">
+				Rates are on request. Management must confirm pricing for the full-day and overnight experiences.
+			</p>
 		</div>
 	</section>
 
@@ -155,7 +157,9 @@
 	<section class="px-6 py-14 text-center">
 		<div class="mx-auto max-w-3xl">
 			<h2 class="text-2xl font-bold text-stone-900 md:text-3xl">Ready to explore the Delta with us?</h2>
-			<p class="mt-3 text-stone-600">Get in touch for availability, pricing, and options to extend your stay.</p>
+			<p class="mt-3 text-stone-600">
+				Get in touch for availability, management-confirmed pricing, and options to extend your stay.
+			</p>
 			<a
 				href={`https://wa.me/${data.settings.whatsapp}?text=${encodeURIComponent('Hello, I would like to enquire about the Boro–Xaxaba Village Experience.')}`}
 				class="mt-6 inline-flex rounded-full bg-brand px-7 py-3.5 font-semibold text-white shadow transition hover:bg-brand-700"

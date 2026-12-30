@@ -19,10 +19,10 @@
 
 	const CATEGORY_META: Record<RateCategory, { title: string; blurb: string }> = {
 		GLAMPING: { title: 'Tented Accommodation', blurb: 'Per night · includes daily breakfast' },
-		EXCURSION: { title: 'Delta Excursions', blurb: 'Mokoro & overnight wilderness trips' },
+		EXCURSION: { title: 'Delta Excursions', blurb: 'Mokoro, overnight camps & Xaxaba Village' },
 		BOAT: { title: 'Boat Cruises', blurb: 'Motorboat trips into the Delta' },
 		TRANSFER: { title: 'Road & Boat Transfers', blurb: 'Between Maun and The Bell Frog' },
-		HELICOPTER: { title: 'Helicopter Horizons Flights', blurb: 'Partner packages · quoted per person in USD' }
+		HELICOPTER: { title: 'Helicopter Horizons Flights', blurb: '2026 USD reference rates · 2027 tariff pending' }
 	};
 
 	const categoryOrder: RateCategory[] = ['GLAMPING', 'EXCURSION', 'BOAT', 'TRANSFER', 'HELICOPTER'];
@@ -46,7 +46,7 @@
 <section id="rates" class="bg-white px-6 py-20 md:py-28">
 	<div class="mx-auto max-w-7xl">
 		<div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-			<SectionHeading label="Rates" title="Activities & Transfer Rates 2026" />
+			<SectionHeading label="2027 Rates" title="Accommodation, Activities & Transfers" />
 			<div class="flex items-center gap-3">
 				<span class="text-xs font-semibold uppercase tracking-widest text-stone-400">Currency</span>
 				<div class="inline-flex rounded-full bg-stone-100 p-1 ring-1 ring-stone-200" role="group" aria-label="Currency">
@@ -110,9 +110,9 @@
 					</ul>
 					{#if group.category === 'HELICOPTER'}
 						<p class="mt-5 rounded-2xl bg-white/70 p-4 text-xs leading-relaxed text-stone-500 ring-1 ring-stone-100">
-							Partnership packages valid 1 Jan 2026 – 31 Dec 2026. Rates are quoted per person in USD
-							(shown in USD) — minimum 2 pax required. Luggage allowance on all flight transfers is
-							strictly limited to a maximum of 20kg per person in soft-sided bags.
+							These supplied prices are 2026 USD reference rates only; Helicopter Horizons has not yet
+							confirmed its 2027 tariff. Minimum 2 guests, per person. Flight transfers allow a maximum
+							of 20 kg per person in soft-sided bags.
 						</p>
 					{/if}
 				</article>
@@ -120,7 +120,9 @@
 		</div>
 
 		{#if settings.ratesFootnote}
-			<p class="mt-8 text-center text-sm text-stone-500">{settings.ratesFootnote}</p>
+			<p class="mt-8 rounded-2xl bg-brand/5 p-5 text-sm leading-relaxed text-stone-600 ring-1 ring-brand/10">
+				<strong class="text-stone-800">2027 rate notes:</strong> {settings.ratesFootnote}
+			</p>
 		{/if}
 	</div>
 </section>

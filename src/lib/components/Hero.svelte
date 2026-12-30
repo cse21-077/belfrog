@@ -187,7 +187,7 @@
 				href="#rates"
 				class="rounded-full border-2 border-white px-8 py-3.5 text-base font-semibold transition hover:bg-white hover:text-stone-900"
 			>
-				See 2026 Rates
+				See 2027 Rates
 			</a>
 		</div>
 	</div>

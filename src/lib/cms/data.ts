@@ -8,7 +8,7 @@ export const tents: Tent[] = [
 		image: '/jackalberry.jpg',
 		images: ['/jackalberry.jpg'],
 		capacity: 2,
-		pricePerNight: 950,
+		pricePerNight: 1016.5,
 		blurb: null,
 		sortOrder: 1,
 		active: true
@@ -20,7 +20,7 @@ export const tents: Tent[] = [
 		image: '/leadwood.jpg',
 		images: ['/leadwood.jpg'],
 		capacity: 2,
-		pricePerNight: 950,
+		pricePerNight: 1016.5,
 		blurb: null,
 		airbnbUrl: 'https://www.airbnb.com/rooms/1102817687322855986',
 		sortOrder: 2,
@@ -33,7 +33,7 @@ export const tents: Tent[] = [
 		image: '/fig-tree.jpg',
 		images: ['/fig-tree.jpg'],
 		capacity: 2,
-		pricePerNight: 950,
+		pricePerNight: 1016.5,
 		blurb: null,
 		airbnbUrl: 'https://www.airbnb.com/rooms/1102858641659803082',
 		sortOrder: 3,
@@ -46,7 +46,7 @@ export const tents: Tent[] = [
 		image: '/knobthorn.jpg',
 		images: ['/knobthorn.jpg'],
 		capacity: 2,
-		pricePerNight: 950,
+		pricePerNight: 1016.5,
 		blurb: null,
 		airbnbUrl: 'https://www.airbnb.com/rooms/1102867484850200575',
 		sortOrder: 4,
@@ -59,7 +59,7 @@ export const tents: Tent[] = [
 		image: '/luxury-tent-1.jpg',
 		images: ['/luxury-tent-1.jpg', '/luxury-tent-outside.jpg', '/luxury-tent-2.jpg'],
 		capacity: 2,
-		pricePerNight: 2950,
+		pricePerNight: 3156.5,
 		blurb:
 			'Only 2 exclusive tents. Private outdoor shower, ensuite bathroom, and complete seasonal river-facing privacy. Includes daily breakfast.',
 		airbnbUrl: 'https://www.airbnb.com/rooms/1826134875541832756',
@@ -73,7 +73,7 @@ export const tents: Tent[] = [
 		image: '/luxury-tent-2.jpg',
 		images: ['/luxury-tent-2.jpg', '/luxury-tent-outside.jpg', '/luxury-tent-1.jpg'],
 		capacity: 2,
-		pricePerNight: 2950,
+		pricePerNight: 3156.5,
 		blurb:
 			'Only 2 exclusive tents. Private outdoor shower, ensuite bathroom, and complete seasonal river-facing privacy. Includes daily breakfast.',
 		airbnbUrl: 'https://www.airbnb.com/rooms/1826152946182384355',
@@ -88,11 +88,12 @@ export const rates: Rate[] = [
 		id: 'standard-tent',
 		category: 'GLAMPING',
 		name: 'Standard Tented Accommodation',
-		details: 'Includes daily breakfast. No single supplement.',
+		details:
+			'Per tent, sleeps two. Shared bathroom and shower facilities. Breakfast included; no single supplement. Accommodation is bed and breakfast only; other meals at the Inn are not included.',
 		minPax: 1,
 		maxPax: 2,
 		unit: 'PER_NIGHT',
-		prices: [{ amount: 950, currency: 'BWP', label: 'Per night · Sleeps 2', sortOrder: 1 }],
+		prices: [{ amount: 1016.5, currency: 'BWP', label: 'Per tent · Sleeps 2', sortOrder: 1 }],
 		sortOrder: 1,
 		active: true
 	},
@@ -101,11 +102,11 @@ export const rates: Rate[] = [
 		category: 'GLAMPING',
 		name: 'Luxury Glamping Tented Suite',
 		details:
-			'Only 2 exclusive tents. Private outdoor shower, ensuite bathroom, and complete seasonal river-facing privacy. Includes daily breakfast.',
+			'Per tent; two exclusive suites. Private outdoor shower, ensuite bathroom and seasonal river-facing privacy. Breakfast included. Accommodation is bed and breakfast only; other meals at the Inn are not included.',
 		minPax: 1,
 		maxPax: 2,
 		unit: 'PER_NIGHT',
-		prices: [{ amount: 2950, currency: 'BWP', label: 'Per night · Sleeps 2', sortOrder: 1 }],
+		prices: [{ amount: 3156.5, currency: 'BWP', label: 'Per tent · Sleeps 2', sortOrder: 1 }],
 		sortOrder: 2,
 		active: true
 	},
@@ -116,13 +117,13 @@ export const rates: Rate[] = [
 		category: 'EXCURSION',
 		name: 'Mokoro Day Trip',
 		details:
-			'Includes short guided bush walk, packed lunch, park fees, and qualified Guide/poler.',
+			'Includes packed lunch, short guided bush walk, park fees and qualified guide/poler. Subject to navigable water levels and safe operating conditions.',
 		minPax: 1,
 		maxPax: null,
 		unit: 'PER_TRIP',
 		prices: [
-			{ amount: 3000, currency: 'BWP', label: 'Solo', sortOrder: 1 },
-			{ amount: 4000, currency: 'BWP', label: '2 PAX', sortOrder: 2 }
+			{ amount: 3210, currency: 'BWP', label: 'Solo', sortOrder: 1 },
+			{ amount: 4280, currency: 'BWP', label: 'For 2', sortOrder: 2 }
 		],
 		sortOrder: 1,
 		active: true
@@ -132,13 +133,13 @@ export const rates: Rate[] = [
 		category: 'EXCURSION',
 		name: '2-Day Mokoro Delta Trip',
 		details:
-			'Overnight wilderness camp. Includes premium camping equipment, qualified Guide, park fees, and all meals.',
+			'All-inclusive overnight wilderness camp: all meals, premium camping equipment, qualified guide and park fees. Water activities are subject to navigable water levels and safe operating conditions.',
 		minPax: 1,
 		maxPax: null,
 		unit: 'PER_PERSON',
 		prices: [
-			{ amount: 8500, currency: 'BWP', label: 'Solo / 1 Tent', sortOrder: 1 },
-			{ amount: 6600, currency: 'BWP', label: 'Per person · 2+ PAX', sortOrder: 2 }
+			{ amount: 9095, currency: 'BWP', label: 'Solo', sortOrder: 1 },
+			{ amount: 7062, currency: 'BWP', label: 'Per person · 2+', sortOrder: 2 }
 		],
 		sortOrder: 2,
 		active: true
@@ -148,12 +149,25 @@ export const rates: Rate[] = [
 		category: 'EXCURSION',
 		name: '2-Day Boat Overnight Camp',
 		details:
-			'Includes private motorboat excursion, all meals, park fees, qualified Guide, premium camping gear, and tents.',
+			'Minimum 2 guests. All-inclusive private motorboat excursion: meals, park fees, qualified guide, camping gear and tents. Subject to navigable water levels and safe operating conditions.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
-		prices: [{ amount: 15000, currency: 'BWP', label: 'Per person', sortOrder: 1 }],
+		prices: [{ amount: 16050, currency: 'BWP', label: 'Per person', sortOrder: 1 }],
 		sortOrder: 3,
+		active: true
+	},
+	{
+		id: 'xaxaba-village',
+		category: 'EXCURSION',
+		name: 'Boro–Xaxaba Village Experience',
+		details:
+			'Full-day adventure departing approximately 06:30 and returning approximately 17:30. Includes coffee or tea beneath an ancient baobab, a community welcome, lunch and time to explore local crafts. Overnight and multi-night all-inclusive camping trips can be tailored with guided game drives and walking safaris. Prices require management confirmation before quoting.',
+		minPax: null,
+		maxPax: null,
+		unit: 'ON_REQUEST',
+		prices: [],
+		sortOrder: 4,
 		active: true
 	},
 
@@ -163,13 +177,13 @@ export const rates: Rate[] = [
 		category: 'BOAT',
 		name: 'Boat Day Trip',
 		details:
-			'Private motorboat excursion. Includes packed lunch, park fees, and qualified Guide.',
+			'Private motorboat day trip, maximum 8 guests. Includes packed lunch, park fees and qualified guide. Subject to navigable water levels and safe operating conditions.',
 		minPax: 1,
 		maxPax: 8,
 		unit: 'PER_TRIP',
 		prices: [
-			{ amount: 6500, currency: 'BWP', label: 'Up to 2 PAX', sortOrder: 1 },
-			{ amount: 1000, currency: 'BWP', label: 'Per extra PAX', sortOrder: 2 }
+			{ amount: 6955, currency: 'BWP', label: 'Up to 2 guests', sortOrder: 1 },
+			{ amount: 1070, currency: 'BWP', label: 'Each extra guest', sortOrder: 2 }
 		],
 		sortOrder: 1,
 		active: true
@@ -178,7 +192,7 @@ export const rates: Rate[] = [
 		id: 'sundowner',
 		category: 'BOAT',
 		name: 'Sundowner Boat Ride',
-		details: 'All staying guests receive a complimentary evening cruise.',
+		details: 'Complimentary for all staying guests, subject to navigable water levels and safe operating conditions.',
 		minPax: null,
 		maxPax: null,
 		unit: 'COMPLIMENTARY',
@@ -192,7 +206,8 @@ export const rates: Rate[] = [
 		id: 'transfer-4x4-long',
 		category: 'TRANSFER',
 		name: '4x4 Road Transfer · Stays of 3+ Nights',
-		details: 'Free round-trip transfers to/from the Inn.',
+		details:
+			'Complimentary return road transfer to and from the Inn for stays of 3+ nights. Do not apply to shorter stays. If an itinerary includes a wilderness-camp night, confirm eligibility with management.',
 		minPax: null,
 		maxPax: null,
 		unit: 'COMPLIMENTARY',
@@ -204,11 +219,11 @@ export const rates: Rate[] = [
 		id: 'transfer-4x4-short',
 		category: 'TRANSFER',
 		name: '4x4 Road Transfer · Stays of 1–2 Nights',
-		details: 'Standard round-trip road transfer.',
+		details: 'Standard return road transfer for stays of 1–2 nights.',
 		minPax: null,
 		maxPax: null,
 		unit: 'PER_TRIP',
-		prices: [{ amount: 500, currency: 'BWP', label: 'Round trip', sortOrder: 1 }],
+		prices: [{ amount: 535, currency: 'BWP', label: 'Round trip', sortOrder: 1 }],
 		sortOrder: 2,
 		active: true
 	},
@@ -216,11 +231,11 @@ export const rates: Rate[] = [
 		id: 'transfer-boat-oneway',
 		category: 'TRANSFER',
 		name: 'Scenic Boat Transfer · One-Way',
-		details: 'Beautiful boat transfer directly to the Inn dock.',
+		details: 'Boat transfer directly to the Inn dock, water levels permitting.',
 		minPax: null,
 		maxPax: null,
 		unit: 'PER_TRIP',
-		prices: [{ amount: 1200, currency: 'BWP', label: 'One way', sortOrder: 1 }],
+		prices: [{ amount: 1284, currency: 'BWP', label: 'One way', sortOrder: 1 }],
 		sortOrder: 3,
 		active: true
 	},
@@ -228,11 +243,11 @@ export const rates: Rate[] = [
 		id: 'transfer-boat-return',
 		category: 'TRANSFER',
 		name: 'Scenic Boat Transfer · Return',
-		details: 'Full pick-up and drop-off return service by boat.',
+		details: 'Return pick-up and drop-off by boat, water levels permitting.',
 		minPax: null,
 		maxPax: null,
 		unit: 'PER_TRIP',
-		prices: [{ amount: 2400, currency: 'BWP', label: 'Return', sortOrder: 1 }],
+		prices: [{ amount: 2568, currency: 'BWP', label: 'Return', sortOrder: 1 }],
 		sortOrder: 4,
 		active: true
 	},
@@ -242,7 +257,7 @@ export const rates: Rate[] = [
 		id: 'heli-transfer-oneway',
 		category: 'HELICOPTER',
 		name: 'Flight Transfer · Maun to The Bell Frog (One-Way)',
-		details: 'Direct helicopter transfer: Maun to The Bell Frog.',
+		details: 		'2026 USD reference rate only; Helicopter Horizons has not confirmed its 2027 tariff. Direct transfer from Maun to The Bell Frog Inn.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
@@ -254,7 +269,8 @@ export const rates: Rate[] = [
 		id: 'heli-transfer-return',
 		category: 'HELICOPTER',
 		name: 'Flight Transfer · Maun to The Bell Frog (Return)',
-		details: '15-Min one-way / 30-Min return. 15 min each way return transfer: Maun – Bell Frog – Maun.',
+		details:
+			'2026 USD reference rate only; Helicopter Horizons has not confirmed its 2027 tariff. 15 minutes each way: Maun – Bell Frog – Maun.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
@@ -266,7 +282,7 @@ export const rates: Rate[] = [
 		id: 'heli-30-scenic',
 		category: 'HELICOPTER',
 		name: '30-Min Doors-Off Scenic Flight',
-		details: 'Departing from Bell Frog and returning to Bell Frog.',
+		details: '2026 USD reference rate only; confirm the 2027 tariff with Helicopter Horizons. Departs from and returns to The Bell Frog Inn.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
@@ -278,7 +294,7 @@ export const rates: Rate[] = [
 		id: 'heli-45-scenic',
 		category: 'HELICOPTER',
 		name: '45-Min Doors-Off Scenic Flight',
-		details: 'Departing from Bell Frog and returning to Bell Frog.',
+		details: '2026 USD reference rate only; confirm the 2027 tariff with Helicopter Horizons. Departs from and returns to The Bell Frog Inn.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
@@ -291,7 +307,7 @@ export const rates: Rate[] = [
 		category: 'HELICOPTER',
 		name: 'Remote Champagne Experience',
 		details:
-			'Add-on to doors-off scenic flights. Includes a midway stop on a deserted palm island to enjoy champagne in the wilderness.',
+			'2026 USD reference rate only; confirm the 2027 tariff with Helicopter Horizons. Add-on to scenic flights, with a stop on a deserted palm island.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
@@ -304,7 +320,7 @@ export const rates: Rate[] = [
 		category: 'HELICOPTER',
 		name: 'Elephant Havens Experience',
 		details:
-			'50-Minute Doors-Off Scenic Flight & Elephant Orphanage Visit. Includes a 1-hour sanctuary visit and donation.',
+			'2026 USD reference rate only; confirm the 2027 tariff with Helicopter Horizons. 50-minute doors-off flight, one-hour elephant sanctuary visit and donation.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
@@ -317,7 +333,7 @@ export const rates: Rate[] = [
 		category: 'HELICOPTER',
 		name: 'Xhoo Community Experience',
 		details:
-			'35-Minute Doors-Off Scenic Flight & Cultural Village Tour. Includes 3-hour immersive guide tour; 25% directly supports community initiatives.',
+			'2026 USD reference rate only; confirm the 2027 tariff with Helicopter Horizons. 35-minute doors-off flight and three-hour guided cultural village tour; 25% supports community initiatives.',
 		minPax: 2,
 		maxPax: null,
 		unit: 'PER_PERSON',
@@ -378,5 +394,6 @@ export const settings: SiteSettings = {
 	fxUsd: 0.074,
 	fxEur: 0.068,
 	reviewsWidgetEmbed: '',
-	ratesFootnote: 'Above rates are per person unless stated otherwise | Valid 1 Jan 2026 – 31 Dec 2026'
+	ratesFootnote:
+		'Bell Frog rates valid 1 Jan – 31 Dec 2027. Accommodation is bed and breakfast only. Water-based activities and transfers depend on navigable water levels and safe operating conditions. If a motorboat activity cannot operate, offer the Xaxaba Village Experience or another agreed alternative and confirm any price difference before guests commit. Helicopter Horizons prices are 2026 reference rates only; confirm their 2027 tariff before quoting.'
 };

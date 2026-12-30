@@ -4,7 +4,7 @@ SvelteKit site for The Bell Frog Inn (Okavango Delta, Botswana) with a built-in 
 
 ## Features
 
-- Public site: hero, accommodation, dedicated Restaurant and Boro–Xaxaba Village Experience pages, full 2026 activities & transfer rates with a **BWP / USD / EUR currency switcher**, Booking.com + Airbnb CTAs, reviews carousel (or third-party widget embed), and a direct booking request form with live availability.
+- Public site: hero, accommodation, dedicated Restaurant and Boro–Xaxaba Village Experience pages, 2027 rates with a **BWP / USD / EUR currency switcher**, Booking.com + Airbnb CTAs, reviews carousel (or third-party widget embed), and a direct booking request form with live availability.
 - **Admin CMS** at `/admin`: dashboard, bookings (confirm/cancel), tents (with multi-photo galleries), rates (with nested price rows), reviews, blocked dates, settings, and a `.docx` export of all site copy.
 - **Booking engine**: availability checks against bookings + imported iCal blocks; new requests are stored, emailed to `bookings@thebellfrog.com` (Resend), and the guest gets an auto-reply.
 - **2-way calendar sync**: imports Airbnb / Booking.com iCal feeds into blocked dates (auto-syncs when stale), and publishes `/api/calendar.ics` so the platforms can subscribe to direct bookings.
@@ -21,6 +21,8 @@ SvelteKit site for The Bell Frog Inn (Okavango Delta, Botswana) with a built-in 
 3. `pnpm db:migrate && pnpm db:seed`
 4. `pnpm dev`
 
+The 2027 pricing migration updates existing tent/rate records and preserves fractional Pula amounts. Apply it to an existing deployment with `pnpm db:migrate`; no full reseed is required.
+
 ## Scripts
 
 | Command | Purpose |
@@ -30,7 +32,7 @@ SvelteKit site for The Bell Frog Inn (Okavango Delta, Botswana) with a built-in 
 | `pnpm check` / `pnpm lint` | Type-check / lint |
 | `pnpm db:generate` | Regenerate Prisma client |
 | `pnpm db:migrate` | Apply migrations (`prisma migrate deploy`) |
-| `pnpm db:seed` | Seed tents, 2026 rates, reviews, settings, admin user |
+| `pnpm db:seed` | Seed tents, 2027 rates, reviews, settings, admin user |
 | `pnpm db:studio` | Prisma Studio |
 
 ## Calendar sync

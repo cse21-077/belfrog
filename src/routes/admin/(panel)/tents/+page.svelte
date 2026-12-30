@@ -32,7 +32,11 @@
 							<td class="px-4 py-3 text-sm font-medium text-stone-900">{tent.name}</td>
 							<td class="px-4 py-3 text-sm text-stone-700">{tent.localName}</td>
 							<td class="px-4 py-3 text-sm text-stone-700">Sleeps {tent.capacity}</td>
-							<td class="px-4 py-3 text-sm text-stone-700">{tent.pricePerNight ? `P${tent.pricePerNight}` : '—'}</td>
+							<td class="px-4 py-3 text-sm text-stone-700">
+								{tent.pricePerNight != null
+									? `P${tent.pricePerNight.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(tent.pricePerNight) ? 0 : 2, maximumFractionDigits: 2 })}`
+									: '—'}
+							</td>
 							<td class="px-4 py-3">
 								<span class="inline-flex rounded-full px-2.5 py-1 text-xs font-semibold {tent.active ? 'bg-brand/10 text-brand' : 'bg-stone-200 text-stone-500'}">
 									{tent.active ? 'Live' : 'Hidden'}

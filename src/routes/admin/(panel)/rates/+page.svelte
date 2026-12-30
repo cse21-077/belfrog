@@ -5,6 +5,15 @@
 
 	let { data } = $props();
 
+	function formatAmount(amount: number | null, currency: string) {
+		if (amount === null) return '—';
+		const formatted = amount.toLocaleString('en-US', {
+			minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+			maximumFractionDigits: 2
+		});
+		return `${currency === 'BWP' ? 'P' : currency === 'USD' ? '$' : '€'}${formatted}`;
+	}
+
 	const categoryTitles: Record<RateCategory, string> = {
 		GLAMPING: 'Tented Accommodation',
 		EXCURSION: 'Delta Excursions',
@@ -52,7 +61,7 @@
 								{:else}
 									{#each rate.prices as price (price.id)}
 										<div>
-											{price.amount != null ? `${price.currency === 'BWP' ? 'P' : price.currency === 'USD' ? '$' : '€'}${price.amount}` : '—'}
+											{formatAmount(price.amount, price.currency)}
 											<span class="text-xs text-stone-500">{price.label}</span>
 										</div>
 									{/each}

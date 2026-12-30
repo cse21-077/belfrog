@@ -16,6 +16,7 @@
 	function formatDate(date: Date) {
 		return date.toISOString().slice(0, 10);
 	}
+
 </script>
 
 <div class="mb-8 flex flex-wrap items-center justify-between gap-4">
@@ -142,6 +143,16 @@
 												<dd class="mt-1 text-sm text-stone-800">
 													{#if booking.phone}
 														<a class="underline hover:text-brand" href="tel:{booking.phone}">{booking.phone}</a>
+														{#if booking.phone.replace(/\D/g, '')}
+															<a
+																class="ml-3 font-semibold text-brand underline hover:text-brand-700"
+																href="https://wa.me/{booking.phone.replace(/\D/g, '')}"
+																target="_blank"
+																rel="noopener noreferrer"
+															>
+																WhatsApp
+															</a>
+														{/if}
 													{:else}
 														Not provided
 													{/if}

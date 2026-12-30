@@ -86,7 +86,7 @@
 		</div>
 		<div>
 			<label class={labelCls} for="pricePerNight">Price per night (Pula)</label>
-			<input id="pricePerNight" name="pricePerNight" type="number" min="0" step="1" class={inputCls} value={tent.pricePerNight ?? ''} placeholder="950" />
+			<input id="pricePerNight" name="pricePerNight" type="number" min="0" step="0.01" class={inputCls} value={tent.pricePerNight ?? ''} placeholder="1016.50" />
 		</div>
 		<div>
 			<label class={labelCls} for="sortOrder">Sort order</label>

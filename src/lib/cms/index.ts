@@ -31,14 +31,18 @@ export function convert(
 	if (from === to) return amount;
 	const bwp = toBWP(amount, from, fx);
 	const out = to === 'BWP' ? bwp : to === 'USD' ? bwp * fx.usd : bwp * fx.eur;
-	return Math.round(out);
+	return Math.round(out * 100) / 100;
 }
 
 export function formatMoney(amount: number | null, currency: Currency): string {
 	if (amount === null) return 'On request';
-	if (currency === 'BWP') return `P${amount.toLocaleString('en-US')}`;
+	const formatted = amount.toLocaleString('en-US', {
+		minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+		maximumFractionDigits: 2
+	});
+	if (currency === 'BWP') return `P${formatted}`;
 	const symbol = currency === 'USD' ? '$' : '€';
-	return `${symbol}${amount.toLocaleString('en-US')}`;
+	return `${symbol}${formatted}`;
 }
 
 export function formatRatePrice(
